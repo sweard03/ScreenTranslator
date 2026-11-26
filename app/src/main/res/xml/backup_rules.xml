@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+   В бэкап уходят только SharedPreferences.
+   База истории переводов (screen_translator.db) НЕ копируется: домен database
+   вообще не включён в бэкап, поэтому перечислять его в <exclude> было бессмысленно.
+   Именно на это ругался lint (FullBackupContent) и из-за этого падал lintVitalRelease.
+-->
+<full-backup-content>
+    <include domain="sharedpref" path="." />
+</full-backup-content>

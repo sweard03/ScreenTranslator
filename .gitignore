@@ -1,0 +1,36 @@
+# --- Gradle / Android build ---------------------------------------------------
+.gradle/
+.kotlin/
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+*.ap_
+*.iml
+
+# --- Local configuration ------------------------------------------------------
+local.properties
+.env
+.env.local
+
+# --- Signing: никогда не коммитить ключи --------------------------------------
+*.jks
+*.keystore
+keystore.properties
+
+# --- IDE ----------------------------------------------------------------------
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# --- AI Studio / вспомогательные артефакты ------------------------------------
+.aistudio/
+/public/
+metadata.json
+
+# --- Логи ---------------------------------------------------------------------
+*.log
