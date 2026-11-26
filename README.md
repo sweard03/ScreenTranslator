@@ -14,6 +14,7 @@ OCR и перевод — на устройстве. Интерфейс — мо
 [![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-2024.09-4285F4?logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![ML Kit](https://img.shields.io/badge/ML%20Kit-on--device-FF6F00?logo=google&logoColor=white)](https://developers.google.com/ml-kit)
 [![Version](https://img.shields.io/badge/version-1.5.6%20(12)-informational)](https://github.com/sweard03/ScreenTranslator/releases/latest)
+[![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 **EN** — ScreenTranslator is a real-time Android screen translator. It captures the display with
 `MediaProjection`, recognizes text on-device with ML Kit, translates it (online or fully offline)
@@ -260,8 +261,8 @@ app/src/main/java/com/example/
 
 ## Лицензия
 
-Лицензия не указана: код опубликован для ознакомления. Если вы хотите использовать его в своём
-продукте или форке — свяжитесь с автором репозитория.
+Проект распространяется по лицензии [MIT](LICENSE) © 2026 sweard03. Можно свободно использовать,
+изменять и распространять код при сохранении текста лицензии и уведомления об авторстве.
 
 ---
 
