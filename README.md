@@ -235,7 +235,9 @@ app/src/main/java/com/example/
 ./gradlew :app:testDebugUnitTest :app:lintVitalRelease
 ```
 
-Полный отчёт аудита (26 находок: 6 Critical/High, 13 Medium, 6 Low) — в [`AUDIT_REPORT.md`](AUDIT_REPORT.md).
+Полный отчёт аудита — в [`AUDIT_REPORT.md`](AUDIT_REPORT.md): 28 находок (6 Critical/High, 14 Medium,
+8 Low), из них 25 исправлены, 3 требуют проверки на реальном устройстве. Плюс 1 advisory OSV.dev,
+признанный недостижимым.
 
 ## Ограничения
 
