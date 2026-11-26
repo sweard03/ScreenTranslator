@@ -22,7 +22,6 @@ and draws the translation over the original UI in a floating overlay.
 
 </div>
 
-![Главный экран](docs/screenshots/main.jpg)
 
 ---
 
