@@ -98,7 +98,7 @@ flowchart LR
 
 ## Установка
 
-Готовые APK — в разделе [**Releases**](https://github.com/sweard03/ScreenTranslator/releases/latest).
+Готовые APK
 
 | Файл | Размер | Для кого |
 |---|---|---|
